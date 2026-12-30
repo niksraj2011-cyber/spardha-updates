@@ -1,0 +1,62 @@
+{
+  "version": "1.0.1",
+  "updatedAt": "2026-12-30",
+  "questions": {
+    "mpsc_c": [
+      {
+        "q": {
+          "mr": "महाराष्ट्राचा राज्य प्राणी कोणता आहे?",
+          "en": "Which is the state animal of Maharashtra?"
+        },
+        "opts": [
+          { "mr": "वाघ", "en": "Tiger" },
+          { "mr": "शेकरू (Giant Squirrel)", "en": "Indian Giant Squirrel (Shekru)" },
+          { "mr": "हरिण", "en": "Deer" },
+          { "mr": "हत्ती", "en": "Elephant" }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "भीमाशंकर अभयारण्यात आढळणारी 'शेकरू' (खार) हा महाराष्ट्राचा राज्य प्राणी आहे.",
+          "en": "Indian Giant Squirrel (Shekru), found in Bhimashankar sanctuary, is the state animal of Maharashtra."
+        }
+      }
+    ],
+    "science": [
+      {
+        "q": {
+          "mr": "हवेत सर्वात जास्त प्रमाणात कोणता वायू असतो?",
+          "en": "Which gas is most abundant in Earth's atmosphere?"
+        },
+        "opts": [
+          { "mr": "ऑक्सिजन (21%)", "en": "Oxygen (21%)" },
+          { "mr": "नायट्रोजन (78%)", "en": "Nitrogen (78%)" },
+          { "mr": "कार्बन डायऑक्साइड", "en": "Carbon Dioxide" },
+          { "mr": "आर्गॉन", "en": "Argon" }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "पृथ्वीच्या वातावरणात सुमारे ७८% नायट्रोजन आणि २१% ऑक्सिजन असतो.",
+          "en": "Earth's atmosphere consists of about 78% Nitrogen and 21% Oxygen."
+        }
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "id": "f_live_1",
+      "cat": "maths",
+      "type": "trick",
+      "title": {
+        "mr": "दोन अंकी संख्येचा वर्ग (ट्रिक)",
+        "en": "Fast Square of Any 2-Digit Number"
+      },
+      "formula": "(10a + b)² = a² | 2ab | b²",
+      "example": {
+        "mr": "23² ⇒ 2² | 2(2)(3) | 3² = 4 | 12 | 9 ⇒ 529.",
+        "en": "23² ⇒ 2² | 2(2)(3) | 3² = 4 | 12 | 9 ⇒ 529."
+      }
+    }
+  ],
+  "experiments": [],
+  "ebooks": []
+}
