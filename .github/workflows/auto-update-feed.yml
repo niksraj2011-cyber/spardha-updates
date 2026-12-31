@@ -1,0 +1,39 @@
+name: Auto-Update Spardha Pariksha Content Feed
+
+on:
+  schedule:
+    # Runs automatically every day at 7:30 AM IST (02:00 UTC)
+    - cron: '0 2 * * *'
+  workflow_dispatch: # Allows manual one-click test run in GitHub Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate daily Current Affairs & MPSC MCQs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_feed.py
+
+      - name: Commit and push updated content-feed.json
+        run: |
+          git config user.name "Spardha Auto-Updater"
+          git config user.email "actions@github.com"
+          git add content-feed.json
+          if git diff --staged --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "Auto-update daily Current Affairs & MCQs ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
