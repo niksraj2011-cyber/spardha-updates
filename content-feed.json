@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "updatedAt": "2026-12-30",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
   "questions": {
     "mpsc_c": [
       {
@@ -9,10 +9,22 @@
           "en": "Which is the state animal of Maharashtra?"
         },
         "opts": [
-          { "mr": "वाघ", "en": "Tiger" },
-          { "mr": "शेकरू (Giant Squirrel)", "en": "Indian Giant Squirrel (Shekru)" },
-          { "mr": "हरिण", "en": "Deer" },
-          { "mr": "हत्ती", "en": "Elephant" }
+          {
+            "mr": "वाघ",
+            "en": "Tiger"
+          },
+          {
+            "mr": "शेकरू (Giant Squirrel)",
+            "en": "Indian Giant Squirrel (Shekru)"
+          },
+          {
+            "mr": "हरिण",
+            "en": "Deer"
+          },
+          {
+            "mr": "हत्ती",
+            "en": "Elephant"
+          }
         ],
         "ans": 1,
         "exp": {
@@ -28,15 +40,1479 @@
           "en": "Which gas is most abundant in Earth's atmosphere?"
         },
         "opts": [
-          { "mr": "ऑक्सिजन (21%)", "en": "Oxygen (21%)" },
-          { "mr": "नायट्रोजन (78%)", "en": "Nitrogen (78%)" },
-          { "mr": "कार्बन डायऑक्साइड", "en": "Carbon Dioxide" },
-          { "mr": "आर्गॉन", "en": "Argon" }
+          {
+            "mr": "ऑक्सिजन (21%)",
+            "en": "Oxygen (21%)"
+          },
+          {
+            "mr": "नायट्रोजन (78%)",
+            "en": "Nitrogen (78%)"
+          },
+          {
+            "mr": "कार्बन डायऑक्साइड",
+            "en": "Carbon Dioxide"
+          },
+          {
+            "mr": "आर्गॉन",
+            "en": "Argon"
+          }
         ],
         "ans": 1,
         "exp": {
           "mr": "पृथ्वीच्या वातावरणात सुमारे ७८% नायट्रोजन आणि २१% ऑक्सिजन असतो.",
           "en": "Earth's atmosphere consists of about 78% Nitrogen and 21% Oxygen."
+        }
+      }
+    ],
+    "current_affairs": [
+      {
+        "q": {
+          "mr": "2026 साठी एकूण किती पद्म पुरस्कार जाहीर झाले?",
+          "en": "How many Padma Awards were announced for 2026?"
+        },
+        "opts": [
+          {
+            "mr": "131",
+            "en": "131"
+          },
+          {
+            "mr": "125",
+            "en": "125"
+          },
+          {
+            "mr": "139",
+            "en": "139"
+          },
+          {
+            "mr": "113",
+            "en": "113"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "5 पद्मविभूषण, 13 पद्मभूषण आणि 113 पद्मश्री.",
+          "en": "5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 मध्ये किती जणांना पद्मविभूषण जाहीर झाला?",
+          "en": "How many people were named for the Padma Vibhushan in 2026?"
+        },
+        "opts": [
+          {
+            "mr": "7",
+            "en": "7"
+          },
+          {
+            "mr": "5",
+            "en": "5"
+          },
+          {
+            "mr": "13",
+            "en": "13"
+          },
+          {
+            "mr": "3",
+            "en": "3"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "के. टी. थॉमस, पी. नारायणन, एन. राजम, धर्मेंद्र आणि व्ही. एस. अच्युतानंदन.",
+          "en": "K. T. Thomas, P. Narayanan, N. Rajam, Dharmendra and V. S. Achuthanandan."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 मध्ये मरणोत्तर पद्मविभूषण मिळालेले चित्रपट अभिनेते कोण?",
+          "en": "Which film actor received the Padma Vibhushan posthumously in 2026?"
+        },
+        "opts": [
+          {
+            "mr": "राजेश खन्ना",
+            "en": "Rajesh Khanna"
+          },
+          {
+            "mr": "मनोज कुमार",
+            "en": "Manoj Kumar"
+          },
+          {
+            "mr": "धर्मेंद्र",
+            "en": "Dharmendra"
+          },
+          {
+            "mr": "ममूटी",
+            "en": "Mammootty"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "धर्मेंद्र यांना कला क्षेत्रासाठी मरणोत्तर पद्मविभूषण मिळाला.",
+          "en": "Dharmendra was honoured posthumously in the field of art."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 मध्ये पद्मविभूषण मिळालेल्या एन. राजम कोणत्या वाद्यासाठी प्रसिद्ध आहेत?",
+          "en": "N. Rajam, a 2026 Padma Vibhushan awardee, is known for which instrument?"
+        },
+        "opts": [
+          {
+            "mr": "सतार",
+            "en": "Sitar"
+          },
+          {
+            "mr": "वीणा",
+            "en": "Veena"
+          },
+          {
+            "mr": "बासरी",
+            "en": "Flute"
+          },
+          {
+            "mr": "व्हायोलिन",
+            "en": "Violin"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "एन. राजम या व्हायोलिनवादक आहेत.",
+          "en": "N. Rajam is a violinist."
+        }
+      },
+      {
+        "q": {
+          "mr": "महाराष्ट्राच्या कोणत्या माजी राज्यपालांना 2026 चा पद्मभूषण जाहीर झाला?",
+          "en": "Which former Governor of Maharashtra was named for the Padma Bhushan in 2026?"
+        },
+        "opts": [
+          {
+            "mr": "भगतसिंह कोश्यारी",
+            "en": "Bhagat Singh Koshyari"
+          },
+          {
+            "mr": "रमेश बैस",
+            "en": "Ramesh Bais"
+          },
+          {
+            "mr": "सी. विद्यासागर राव",
+            "en": "C. Vidyasagar Rao"
+          },
+          {
+            "mr": "के. शंकरनारायणन",
+            "en": "K. Sankaranarayanan"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "2026 च्या 13 पद्मभूषण मानकऱ्यांत त्यांचा समावेश आहे.",
+          "en": "He is one of the 13 Padma Bhushan awardees of 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा नोबेल शांतता पुरस्कार कोणाला मिळाला?",
+          "en": "Who received the 2026 Nobel Peace Prize?"
+        },
+        "opts": [
+          {
+            "mr": "मलाला युसुफझाई",
+            "en": "Malala Yousafzai"
+          },
+          {
+            "mr": "नवी पिल्ले",
+            "en": "Navi Pillay"
+          },
+          {
+            "mr": "ग्रेटा थुनबर्ग",
+            "en": "Greta Thunberg"
+          },
+          {
+            "mr": "अँटोनियो गुटेरेस",
+            "en": "Antonio Guterres"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "शांतता आणि आंतरराष्ट्रीय कायद्यासाठी केलेल्या कार्यासाठी. त्या दक्षिण आफ्रिकेच्या कायदेतज्ज्ञ आहेत.",
+          "en": "For her work for peace and international law. She is a South African jurist."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा साहित्याचा नोबेल पुरस्कार कोणाला मिळाला?",
+          "en": "Who won the 2026 Nobel Prize in Literature?"
+        },
+        "opts": [
+          {
+            "mr": "मार्गारेट ॲटवूड",
+            "en": "Margaret Atwood"
+          },
+          {
+            "mr": "हान कांग",
+            "en": "Han Kang"
+          },
+          {
+            "mr": "ॲन कार्सन",
+            "en": "Anne Carson"
+          },
+          {
+            "mr": "हारुकी मुराकामी",
+            "en": "Haruki Murakami"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "ॲन कार्सन यांचा जन्म कॅनडात झाला.",
+          "en": "Anne Carson was born in Canada."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा भौतिकशास्त्राचा नोबेल पुरस्कार कोणाला मिळाला?",
+          "en": "Who won the 2026 Nobel Prize in Physics?"
+        },
+        "opts": [
+          {
+            "mr": "पीटर हिग्ज",
+            "en": "Peter Higgs"
+          },
+          {
+            "mr": "जेफ्री हिंटन",
+            "en": "Geoffrey Hinton"
+          },
+          {
+            "mr": "जॉन हॉपफील्ड",
+            "en": "John Hopfield"
+          },
+          {
+            "mr": "फ्रान्सिस हालझेन",
+            "en": "Francis Halzen"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "आइसक्यूब न्यूट्रिनो वेधशाळेतील योगदानासाठी.",
+          "en": "For his contributions to the IceCube Neutrino Observatory."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा वैद्यकशास्त्राचा नोबेल पुरस्कार कोणत्या संशोधनासाठी मिळाला?",
+          "en": "The 2026 Nobel Prize in Medicine was given for research on what?"
+        },
+        "opts": [
+          {
+            "mr": "प्रकाशाने नियंत्रित आयन मार्ग व ऑप्टोजेनेटिक्स",
+            "en": "Light-gated ion channels and optogenetics"
+          },
+          {
+            "mr": "हिपॅटायटिस सी विषाणू",
+            "en": "Hepatitis C virus"
+          },
+          {
+            "mr": "mRNA लस",
+            "en": "mRNA vaccines"
+          },
+          {
+            "mr": "मायक्रो RNA",
+            "en": "MicroRNA"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "कार्ल डायसेरॉथ, पीटर हेगमन आणि जॉर्ज नागेल यांना हा पुरस्कार मिळाला.",
+          "en": "Karl Deisseroth, Peter Hegemann and Georg Nagel shared the prize."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा अर्थशास्त्राचा नोबेल स्मृती पुरस्कार कोणाला मिळाला?",
+          "en": "Who won the 2026 Nobel memorial prize in Economic Sciences?"
+        },
+        "opts": [
+          {
+            "mr": "बेन बर्नान्के व फिलिप डिब्विग",
+            "en": "Ben Bernanke and Philip Dybvig"
+          },
+          {
+            "mr": "रॉबर्ट हॉल व मायकेल वुडफोर्ड",
+            "en": "Robert Hall and Michael Woodford"
+          },
+          {
+            "mr": "क्लॉडिया गोल्डिन",
+            "en": "Claudia Goldin"
+          },
+          {
+            "mr": "अभिजित बॅनर्जी व एस्थर डफ्लो",
+            "en": "Abhijit Banerjee and Esther Duflo"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "आर्थिक चढ-उतार हाताळण्यास मदत करणाऱ्या आर्थिक प्रतिमानांसाठी.",
+          "en": "For economic models that help to manage economic fluctuations."
+        }
+      },
+      {
+        "q": {
+          "mr": "केंद्रीय अर्थसंकल्प 2026-27 मध्ये राजकोषीय तुटीचे उद्दिष्ट GDP च्या किती टक्के आहे?",
+          "en": "What fiscal deficit target, as a share of GDP, does the Union Budget 2026-27 set?"
+        },
+        "opts": [
+          {
+            "mr": "4.9%",
+            "en": "4.9%"
+          },
+          {
+            "mr": "5.1%",
+            "en": "5.1%"
+          },
+          {
+            "mr": "4.3%",
+            "en": "4.3%"
+          },
+          {
+            "mr": "3.5%",
+            "en": "3.5%"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "2025-26 साठी सुधारित अंदाज 4.4% होता.",
+          "en": "The revised estimate for 2025-26 was 4.4%."
+        }
+      },
+      {
+        "q": {
+          "mr": "केंद्रीय अर्थसंकल्प 2026-27 मध्ये भांडवली खर्चासाठी किती तरतूद आहे?",
+          "en": "How much capital expenditure does the Union Budget 2026-27 provide for?"
+        },
+        "opts": [
+          {
+            "mr": "₹8.4 लाख कोटी",
+            "en": "₹8.4 lakh crore"
+          },
+          {
+            "mr": "₹15.5 लाख कोटी",
+            "en": "₹15.5 lakh crore"
+          },
+          {
+            "mr": "₹10.2 लाख कोटी",
+            "en": "₹10.2 lakh crore"
+          },
+          {
+            "mr": "₹12.2 लाख कोटी",
+            "en": "₹12.2 lakh crore"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "आधीच्या वर्षी अर्थसंकल्पात ही रक्कम ₹11.2 लाख कोटी होती.",
+          "en": "The previous year's budget figure was ₹11.2 lakh crore."
+        }
+      },
+      {
+        "q": {
+          "mr": "केंद्रीय अर्थसंकल्प 2026-27 चा एकूण खर्च सुमारे किती आहे?",
+          "en": "What is the approximate total expenditure in the Union Budget 2026-27?"
+        },
+        "opts": [
+          {
+            "mr": "₹53.5 लाख कोटी",
+            "en": "₹53.5 lakh crore"
+          },
+          {
+            "mr": "₹44.5 लाख कोटी",
+            "en": "₹44.5 lakh crore"
+          },
+          {
+            "mr": "₹62.5 लाख कोटी",
+            "en": "₹62.5 lakh crore"
+          },
+          {
+            "mr": "₹36.5 लाख कोटी",
+            "en": "₹36.5 lakh crore"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "कर्जाशिवाय जमा होणारी रक्कम ₹36.5 लाख कोटी अंदाजित आहे.",
+          "en": "Receipts other than borrowing are estimated at ₹36.5 lakh crore."
+        }
+      },
+      {
+        "q": {
+          "mr": "डिसेंबर 2026 च्या पतधोरणात रिझर्व्ह बँकेने रेपो दर किती केला?",
+          "en": "What repo rate did the RBI set in its December 2026 monetary policy?"
+        },
+        "opts": [
+          {
+            "mr": "5.25%",
+            "en": "5.25%"
+          },
+          {
+            "mr": "6.00%",
+            "en": "6.00%"
+          },
+          {
+            "mr": "6.50%",
+            "en": "6.50%"
+          },
+          {
+            "mr": "5.50%",
+            "en": "5.50%"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "4 डिसेंबर 2026 रोजी रेपो दर 5.50% वरून 6.00% करण्यात आला.",
+          "en": "On 4 December 2026 the rate was raised from 5.50% to 6.00%."
+        }
+      },
+      {
+        "q": {
+          "mr": "डिसेंबर 2026 मध्ये रिझर्व्ह बँकेने रेपो दरात किती वाढ केली?",
+          "en": "By how much did the RBI raise the repo rate in December 2026?"
+        },
+        "opts": [
+          {
+            "mr": "75 आधार अंक",
+            "en": "75 basis points"
+          },
+          {
+            "mr": "25 आधार अंक",
+            "en": "25 basis points"
+          },
+          {
+            "mr": "50 आधार अंक",
+            "en": "50 basis points"
+          },
+          {
+            "mr": "100 आधार अंक",
+            "en": "100 basis points"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "100 आधार अंक म्हणजे 1%. म्हणून 50 आधार अंक म्हणजे 0.50%.",
+          "en": "100 basis points make 1%, so 50 basis points are 0.50%."
+        }
+      },
+      {
+        "q": {
+          "mr": "107 वी घटनादुरुस्ती (2026) मुख्यतः कशाशी संबंधित आहे?",
+          "en": "What is the 107th Constitutional Amendment (2026) mainly about?"
+        },
+        "opts": [
+          {
+            "mr": "वस्तू व सेवा कर",
+            "en": "Goods and Services Tax"
+          },
+          {
+            "mr": "सहकारी संस्था",
+            "en": "Co-operative societies"
+          },
+          {
+            "mr": "राष्ट्रीय न्यायिक नियुक्ती आयोग",
+            "en": "National Judicial Appointments Commission"
+          },
+          {
+            "mr": "लोकसभा व विधानसभांत महिलांसाठी एक-तृतीयांश जागा",
+            "en": "One-third of seats for women in the Lok Sabha and Assemblies"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "या दुरुस्तीत जागांची संख्या 50% वाढवण्याचीही तरतूद आहे.",
+          "en": "It also provides for a 50% increase in the number of seats."
+        }
+      },
+      {
+        "q": {
+          "mr": "107 व्या घटनादुरुस्तीनंतर लोकसभेची कमाल सदस्यसंख्या किती असू शकते?",
+          "en": "After the 107th Amendment, what is the maximum strength of the Lok Sabha?"
+        },
+        "opts": [
+          {
+            "mr": "850",
+            "en": "850"
+          },
+          {
+            "mr": "1000",
+            "en": "1000"
+          },
+          {
+            "mr": "750",
+            "en": "750"
+          },
+          {
+            "mr": "550",
+            "en": "550"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "राज्यांतून 815 आणि केंद्रशासित प्रदेशांतून 35 पर्यंत.",
+          "en": "Up to 815 from the States and 35 from the Union territories."
+        }
+      },
+      {
+        "q": {
+          "mr": "107 वी घटनादुरुस्ती संसदेत कितव्या घटनादुरुस्ती विधेयकाच्या रूपात मांडली होती?",
+          "en": "The 107th Amendment was introduced in Parliament as which Constitution Amendment Bill?"
+        },
+        "opts": [
+          {
+            "mr": "128 वे",
+            "en": "128th"
+          },
+          {
+            "mr": "132 वे",
+            "en": "132nd"
+          },
+          {
+            "mr": "122 वे",
+            "en": "122nd"
+          },
+          {
+            "mr": "131 वे",
+            "en": "131st"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "131 वे घटनादुरुस्ती विधेयक एप्रिल 2026 मध्ये लोकसभेत मंजूर झाले नव्हते.",
+          "en": "The 131st Amendment Bill had failed in the Lok Sabha in April 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "जुलै 2026 मध्ये भारतातील कोणते स्थळ युनेस्कोच्या जागतिक वारसा यादीत आले?",
+          "en": "Which Indian site joined the UNESCO World Heritage List in July 2026?"
+        },
+        "opts": [
+          {
+            "mr": "द्वारका",
+            "en": "Dwarka"
+          },
+          {
+            "mr": "लोणार",
+            "en": "Lonar"
+          },
+          {
+            "mr": "सारनाथ",
+            "en": "Sarnath"
+          },
+          {
+            "mr": "कुशीनगर",
+            "en": "Kushinagar"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "सारनाथ उत्तर प्रदेशात आहे. गौतम बुद्धांनी पहिला उपदेश येथे दिला.",
+          "en": "Sarnath is in Uttar Pradesh. The Buddha gave his first sermon there."
+        }
+      },
+      {
+        "q": {
+          "mr": "सारनाथच्या समावेशानंतर भारतातील जागतिक वारसा स्थळांची संख्या किती झाली?",
+          "en": "How many World Heritage Sites does India have after Sarnath was added?"
+        },
+        "opts": [
+          {
+            "mr": "40",
+            "en": "40"
+          },
+          {
+            "mr": "44",
+            "en": "44"
+          },
+          {
+            "mr": "42",
+            "en": "42"
+          },
+          {
+            "mr": "45",
+            "en": "45"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "या संख्येनुसार भारत जगात सहाव्या क्रमांकावर आहे.",
+          "en": "India ranks sixth in the world by this number."
+        }
+      },
+      {
+        "q": {
+          "mr": "सारनाथचा समावेश झालेले जागतिक वारसा समितीचे 48 वे सत्र कोठे झाले?",
+          "en": "Where was the 48th session of the World Heritage Committee, which added Sarnath, held?"
+        },
+        "opts": [
+          {
+            "mr": "बुसान, दक्षिण कोरिया",
+            "en": "Busan, South Korea"
+          },
+          {
+            "mr": "पॅरिस, फ्रान्स",
+            "en": "Paris, France"
+          },
+          {
+            "mr": "रियाध, सौदी अरेबिया",
+            "en": "Riyadh, Saudi Arabia"
+          },
+          {
+            "mr": "नवी दिल्ली, भारत",
+            "en": "New Delhi, India"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "हे सत्र जुलै 2026 मध्ये झाले.",
+          "en": "The session was held in July 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "एप्रिल 2026 मध्ये प्रथमच क्रांतिक (critical) झालेली वेगवान प्रजनक अणुभट्टी (PFBR) कोठे आहे?",
+          "en": "Where is the Prototype Fast Breeder Reactor that first reached criticality in April 2026?"
+        },
+        "opts": [
+          {
+            "mr": "कैगा, कर्नाटक",
+            "en": "Kaiga, Karnataka"
+          },
+          {
+            "mr": "कल्पाक्कम, तमिळनाडू",
+            "en": "Kalpakkam, Tamil Nadu"
+          },
+          {
+            "mr": "तारापूर, महाराष्ट्र",
+            "en": "Tarapur, Maharashtra"
+          },
+          {
+            "mr": "काक्रापार, गुजरात",
+            "en": "Kakrapar, Gujarat"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "6 एप्रिल 2026 रोजी 500 मेगावॅट क्षमतेची ही अणुभट्टी क्रांतिक झाली.",
+          "en": "The 500 MWe reactor reached criticality on 6 April 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "कल्पाक्कम येथील वेगवान प्रजनक अणुभट्टी (PFBR) कोणत्या संस्थेने उभारली?",
+          "en": "Which organisation built the Prototype Fast Breeder Reactor at Kalpakkam?"
+        },
+        "opts": [
+          {
+            "mr": "इस्रो (ISRO)",
+            "en": "ISRO"
+          },
+          {
+            "mr": "भेल (BHEL)",
+            "en": "BHEL"
+          },
+          {
+            "mr": "भाविनी (BHAVINI)",
+            "en": "BHAVINI"
+          },
+          {
+            "mr": "डीआरडीओ (DRDO)",
+            "en": "DRDO"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "भाविनी म्हणजे भारतीय नाभिकीय विद्युत निगम लिमिटेड.",
+          "en": "BHAVINI stands for Bharatiya Nabhikiya Vidyut Nigam Limited."
+        }
+      },
+      {
+        "q": {
+          "mr": "भारतातून कक्षेत पोहोचलेला पहिला खासगी प्रक्षेपक “विक्रम-1” कोणत्या कंपनीने बनवला?",
+          "en": "Which company built Vikram-1, the first private rocket launched from India to reach orbit?"
+        },
+        "opts": [
+          {
+            "mr": "ध्रुव स्पेस",
+            "en": "Dhruva Space"
+          },
+          {
+            "mr": "पिक्सेल",
+            "en": "Pixxel"
+          },
+          {
+            "mr": "अग्निकुल कॉसमॉस",
+            "en": "Agnikul Cosmos"
+          },
+          {
+            "mr": "स्कायरूट एरोस्पेस",
+            "en": "Skyroot Aerospace"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "जुलै 2026 मध्ये श्रीहरिकोटा येथून हे प्रक्षेपण झाले.",
+          "en": "It was launched from Sriharikota in July 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "जनगणना 2027 ही भारताची एकूण कितवी जनगणना आहे?",
+          "en": "Census 2027 is which census of India in the series?"
+        },
+        "opts": [
+          {
+            "mr": "16 वी",
+            "en": "16th"
+          },
+          {
+            "mr": "15 वी",
+            "en": "15th"
+          },
+          {
+            "mr": "14 वी",
+            "en": "14th"
+          },
+          {
+            "mr": "8 वी",
+            "en": "8th"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "स्वातंत्र्यानंतरची ही 8 वी जनगणना आहे.",
+          "en": "It is the 8th census since independence."
+        }
+      },
+      {
+        "q": {
+          "mr": "जनगणना 2027 चे मुख्य वैशिष्ट्य कोणते?",
+          "en": "What is the main feature of Census 2027?"
+        },
+        "opts": [
+          {
+            "mr": "फक्त शहरांची जनगणना",
+            "en": "A census of cities only"
+          },
+          {
+            "mr": "भारताची पहिली डिजिटल जनगणना",
+            "en": "India's first digital census"
+          },
+          {
+            "mr": "पोस्टाने होणारी जनगणना",
+            "en": "A census by post"
+          },
+          {
+            "mr": "फक्त नमुना पाहणी",
+            "en": "A sample survey only"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "माहिती मोबाइल ॲपवर गोळा होते. स्व-गणनेचा पर्यायही आहे.",
+          "en": "Data is collected on a mobile app. People may also fill in their own details."
+        }
+      },
+      {
+        "q": {
+          "mr": "जनगणना 2027 मध्ये सर्व जातींची नोंद होणार आहे. अशी नोंद याआधी कोणत्या वर्षी झाली होती?",
+          "en": "Census 2027 will record all castes. In which year was this last done?"
+        },
+        "opts": [
+          {
+            "mr": "1951",
+            "en": "1951"
+          },
+          {
+            "mr": "2001",
+            "en": "2001"
+          },
+          {
+            "mr": "1931",
+            "en": "1931"
+          },
+          {
+            "mr": "1971",
+            "en": "1971"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "जातींची नोंद दुसऱ्या टप्प्यात, लोकसंख्या गणनेत होणार आहे.",
+          "en": "Castes will be recorded in the second phase, the population count."
+        }
+      },
+      {
+        "q": {
+          "mr": "भारतातील पहिली हायड्रोजन रेल्वे कोणत्या मार्गावर सुरू झाली?",
+          "en": "On which route did India's first hydrogen train start?"
+        },
+        "opts": [
+          {
+            "mr": "कालका-शिमला",
+            "en": "Kalka-Shimla"
+          },
+          {
+            "mr": "मुंबई-पुणे",
+            "en": "Mumbai-Pune"
+          },
+          {
+            "mr": "दिल्ली-आग्रा",
+            "en": "Delhi-Agra"
+          },
+          {
+            "mr": "जिंद-सोनीपत",
+            "en": "Jind-Sonipat"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "हा मार्ग हरियाणात आहे. जुलै 2026 मध्ये ही रेल्वे सुरू झाली.",
+          "en": "The route is in Haryana. The train started in July 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "जानेवारी 2026 मध्ये पहिली वंदे भारत शयनयान (स्लीपर) रेल्वे कोणत्या दोन स्थानकांदरम्यान सुरू झाली?",
+          "en": "Between which two stations did the first Vande Bharat Sleeper train start in January 2026?"
+        },
+        "opts": [
+          {
+            "mr": "हावडा-कामाख्या",
+            "en": "Howrah-Kamakhya"
+          },
+          {
+            "mr": "चेन्नई-बेंगळुरू",
+            "en": "Chennai-Bengaluru"
+          },
+          {
+            "mr": "मुंबई-दिल्ली",
+            "en": "Mumbai-Delhi"
+          },
+          {
+            "mr": "दिल्ली-श्रीनगर",
+            "en": "Delhi-Srinagar"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "ही रेल्वे पश्चिम बंगाल आणि आसाम यांना जोडते.",
+          "en": "It links West Bengal and Assam."
+        }
+      },
+      {
+        "q": {
+          "mr": "फेब्रुवारी 2026 मधील “AI इम्पॅक्ट समिट” कोठे झाली?",
+          "en": "Where was the AI Impact Summit held in February 2026?"
+        },
+        "opts": [
+          {
+            "mr": "हैदराबाद",
+            "en": "Hyderabad"
+          },
+          {
+            "mr": "नवी दिल्ली",
+            "en": "New Delhi"
+          },
+          {
+            "mr": "मुंबई",
+            "en": "Mumbai"
+          },
+          {
+            "mr": "बेंगळुरू",
+            "en": "Bengaluru"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "ही परिषद भारत मंडपम येथे झाली.",
+          "en": "It was held at Bharat Mandapam."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 ची 18 वी ब्रिक्स (BRICS) शिखर परिषद कोणत्या देशाने आयोजित केली?",
+          "en": "Which country hosted the 18th BRICS summit in 2026?"
+        },
+        "opts": [
+          {
+            "mr": "चीन",
+            "en": "China"
+          },
+          {
+            "mr": "ब्राझील",
+            "en": "Brazil"
+          },
+          {
+            "mr": "भारत",
+            "en": "India"
+          },
+          {
+            "mr": "दक्षिण आफ्रिका",
+            "en": "South Africa"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "सप्टेंबर 2026 मध्ये ही परिषद नवी दिल्लीत झाली.",
+          "en": "It was held in New Delhi in September 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "फेब्रुवारी 2026 मध्ये आंतरराष्ट्रीय फ्लीट रिव्ह्यू (युद्धनौका संचलन) कोठे झाले?",
+          "en": "Where was the International Fleet Review held in February 2026?"
+        },
+        "opts": [
+          {
+            "mr": "मुंबई",
+            "en": "Mumbai"
+          },
+          {
+            "mr": "कोची",
+            "en": "Kochi"
+          },
+          {
+            "mr": "चेन्नई",
+            "en": "Chennai"
+          },
+          {
+            "mr": "विशाखापट्टणम",
+            "en": "Visakhapatnam"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "भारतीय नौदलाने याचे आयोजन केले.",
+          "en": "It was organised by the Indian Navy."
+        }
+      },
+      {
+        "q": {
+          "mr": "31 मे 2026 रोजी संरक्षण दलप्रमुख (CDS) म्हणून कोणी पदभार घेतला?",
+          "en": "Who took over as Chief of Defence Staff (CDS) on 31 May 2026?"
+        },
+        "opts": [
+          {
+            "mr": "एन. एस. राजा सुब्रमणी",
+            "en": "N. S. Raja Subramani"
+          },
+          {
+            "mr": "उपेंद्र द्विवेदी",
+            "en": "Upendra Dwivedi"
+          },
+          {
+            "mr": "अनिल चौहान",
+            "en": "Anil Chauhan"
+          },
+          {
+            "mr": "धीरज सेठ",
+            "en": "Dhiraj Seth"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "त्यांच्याआधी जनरल अनिल चौहान CDS होते.",
+          "en": "General Anil Chauhan was CDS before him."
+        }
+      },
+      {
+        "q": {
+          "mr": "विक्रम मिस्री यांच्यानंतर भारताचे परराष्ट्र सचिव कोण झाले?",
+          "en": "Who succeeded Vikram Misri as India's Foreign Secretary?"
+        },
+        "opts": [
+          {
+            "mr": "विजय गोखले",
+            "en": "Vijay Gokhale"
+          },
+          {
+            "mr": "पवन कपूर",
+            "en": "Pavan Kapoor"
+          },
+          {
+            "mr": "विनय क्वात्रा",
+            "en": "Vinay Kwatra"
+          },
+          {
+            "mr": "हर्षवर्धन श्रृंगला",
+            "en": "Harsh Vardhan Shringla"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "डिसेंबर 2026 मध्ये त्यांनी पदभार घेतला.",
+          "en": "He took charge in December 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "जानेवारी 2026 मध्ये भारताने कोणासोबत मुक्त व्यापार करारावरील वाटाघाटी पूर्ण केल्या?",
+          "en": "With whom did India conclude free trade agreement talks in January 2026?"
+        },
+        "opts": [
+          {
+            "mr": "ब्राझील",
+            "en": "Brazil"
+          },
+          {
+            "mr": "जपान",
+            "en": "Japan"
+          },
+          {
+            "mr": "युरोपीय संघ",
+            "en": "European Union"
+          },
+          {
+            "mr": "रशिया",
+            "en": "Russia"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "27 जानेवारी 2026 रोजी याची घोषणा झाली.",
+          "en": "It was announced on 27 January 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा पुरुष T20 विश्वचषक कोणत्या संघाने जिंकला?",
+          "en": "Which team won the 2026 Men's T20 World Cup?"
+        },
+        "opts": [
+          {
+            "mr": "न्यूझीलंड",
+            "en": "New Zealand"
+          },
+          {
+            "mr": "ऑस्ट्रेलिया",
+            "en": "Australia"
+          },
+          {
+            "mr": "इंग्लंड",
+            "en": "England"
+          },
+          {
+            "mr": "भारत",
+            "en": "India"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "भारताने अंतिम सामन्यात न्यूझीलंडचा 96 धावांनी पराभव केला.",
+          "en": "India beat New Zealand by 96 runs in the final."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या पुरुष T20 विश्वचषकाचा अंतिम सामना कोठे झाला?",
+          "en": "Where was the final of the 2026 Men's T20 World Cup played?"
+        },
+        "opts": [
+          {
+            "mr": "अहमदाबाद",
+            "en": "Ahmedabad"
+          },
+          {
+            "mr": "मुंबई",
+            "en": "Mumbai"
+          },
+          {
+            "mr": "कोलंबो",
+            "en": "Colombo"
+          },
+          {
+            "mr": "कोलकाता",
+            "en": "Kolkata"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "8 मार्च 2026 रोजी नरेंद्र मोदी स्टेडियमवर.",
+          "en": "At the Narendra Modi Stadium on 8 March 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या पुरुष T20 विश्वचषकात मालिकावीर (Player of the Tournament) कोण ठरला?",
+          "en": "Who was Player of the Tournament at the 2026 Men's T20 World Cup?"
+        },
+        "opts": [
+          {
+            "mr": "जसप्रीत बुमराह",
+            "en": "Jasprit Bumrah"
+          },
+          {
+            "mr": "संजू सॅमसन",
+            "en": "Sanju Samson"
+          },
+          {
+            "mr": "सूर्यकुमार यादव",
+            "en": "Suryakumar Yadav"
+          },
+          {
+            "mr": "अभिषेक शर्मा",
+            "en": "Abhishek Sharma"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "जसप्रीत बुमराह अंतिम सामन्याचा सामनावीर ठरला.",
+          "en": "Jasprit Bumrah was Player of the Match in the final."
+        }
+      },
+      {
+        "q": {
+          "mr": "भारताने पुरुष T20 विश्वचषक 2026 पर्यंत एकूण किती वेळा जिंकला आहे?",
+          "en": "How many times has India won the Men's T20 World Cup up to 2026?"
+        },
+        "opts": [
+          {
+            "mr": "2",
+            "en": "2"
+          },
+          {
+            "mr": "4",
+            "en": "4"
+          },
+          {
+            "mr": "3",
+            "en": "3"
+          },
+          {
+            "mr": "1",
+            "en": "1"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "2007, 2024 आणि 2026.",
+          "en": "2007, 2024 and 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा फिफा फुटबॉल विश्वचषक (पुरुष) कोणत्या देशाने जिंकला?",
+          "en": "Which country won the 2026 men's FIFA World Cup?"
+        },
+        "opts": [
+          {
+            "mr": "अर्जेंटिना",
+            "en": "Argentina"
+          },
+          {
+            "mr": "फ्रान्स",
+            "en": "France"
+          },
+          {
+            "mr": "ब्राझील",
+            "en": "Brazil"
+          },
+          {
+            "mr": "स्पेन",
+            "en": "Spain"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "स्पेनने अंतिम सामन्यात अर्जेंटिनाचा 1-0 असा पराभव केला.",
+          "en": "Spain beat Argentina 1-0 in the final."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 चा फिफा विश्वचषक कोणत्या देशांनी मिळून आयोजित केला?",
+          "en": "Which countries jointly hosted the 2026 FIFA World Cup?"
+        },
+        "opts": [
+          {
+            "mr": "अमेरिका, कॅनडा, मेक्सिको",
+            "en": "USA, Canada, Mexico"
+          },
+          {
+            "mr": "स्पेन, पोर्तुगाल, मोरोक्को",
+            "en": "Spain, Portugal, Morocco"
+          },
+          {
+            "mr": "ब्राझील, अर्जेंटिना, उरुग्वे",
+            "en": "Brazil, Argentina, Uruguay"
+          },
+          {
+            "mr": "जपान, दक्षिण कोरिया",
+            "en": "Japan, South Korea"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "यात प्रथमच 48 संघ खेळले.",
+          "en": "It was the first with 48 teams."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या राष्ट्रकुल क्रीडा स्पर्धा कोठे झाल्या?",
+          "en": "Where were the 2026 Commonwealth Games held?"
+        },
+        "opts": [
+          {
+            "mr": "अहमदाबाद",
+            "en": "Ahmedabad"
+          },
+          {
+            "mr": "ग्लासगो",
+            "en": "Glasgow"
+          },
+          {
+            "mr": "मेलबर्न",
+            "en": "Melbourne"
+          },
+          {
+            "mr": "बर्मिंगहॅम",
+            "en": "Birmingham"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "ग्लासगो स्कॉटलंडमध्ये आहे. स्पर्धा 23 जुलै ते 2 ऑगस्ट 2026 दरम्यान झाल्या.",
+          "en": "Glasgow is in Scotland. The Games ran from 23 July to 2 August 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या राष्ट्रकुल क्रीडा स्पर्धांत भारताने एकूण किती पदके जिंकली?",
+          "en": "How many medals did India win at the 2026 Commonwealth Games?"
+        },
+        "opts": [
+          {
+            "mr": "101",
+            "en": "101"
+          },
+          {
+            "mr": "61",
+            "en": "61"
+          },
+          {
+            "mr": "39",
+            "en": "39"
+          },
+          {
+            "mr": "22",
+            "en": "22"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "13 सुवर्ण, 17 रौप्य आणि 9 कांस्य. भारत चौथ्या क्रमांकावर राहिला.",
+          "en": "13 gold, 17 silver and 9 bronze. India finished fourth."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या आशियाई क्रीडा स्पर्धा कोठे झाल्या?",
+          "en": "Where were the 2026 Asian Games held?"
+        },
+        "opts": [
+          {
+            "mr": "जकार्ता, इंडोनेशिया",
+            "en": "Jakarta, Indonesia"
+          },
+          {
+            "mr": "दोहा, कतार",
+            "en": "Doha, Qatar"
+          },
+          {
+            "mr": "हांगझोउ, चीन",
+            "en": "Hangzhou, China"
+          },
+          {
+            "mr": "आइची-नागोया, जपान",
+            "en": "Aichi-Nagoya, Japan"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "स्पर्धा 19 सप्टेंबर ते 4 ऑक्टोबर 2026 दरम्यान झाल्या.",
+          "en": "They ran from 19 September to 4 October 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या आशियाई क्रीडा स्पर्धांत भारताने एकूण किती पदके जिंकली?",
+          "en": "How many medals did India win at the 2026 Asian Games?"
+        },
+        "opts": [
+          {
+            "mr": "85",
+            "en": "85"
+          },
+          {
+            "mr": "106",
+            "en": "106"
+          },
+          {
+            "mr": "70",
+            "en": "70"
+          },
+          {
+            "mr": "57",
+            "en": "57"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "भारताची सर्वोत्तम कामगिरी 2023 मधील हांगझोउ स्पर्धेत 106 पदके ही आहे.",
+          "en": "India's best is 106 medals at the Hangzhou Games held in 2023."
+        }
+      },
+      {
+        "q": {
+          "mr": "2026 च्या आशियाई पॅरा क्रीडा स्पर्धांत भारताने किती पदके जिंकून विक्रम केला?",
+          "en": "With how many medals did India set its record at the 2026 Asian Para Games?"
+        },
+        "opts": [
+          {
+            "mr": "111",
+            "en": "111"
+          },
+          {
+            "mr": "114",
+            "en": "114"
+          },
+          {
+            "mr": "85",
+            "en": "85"
+          },
+          {
+            "mr": "72",
+            "en": "72"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "आशियाई पॅरा क्रीडा स्पर्धांतील ही भारताची सर्वाधिक पदके आहेत.",
+          "en": "This is India's highest total at the Asian Para Games."
+        }
+      },
+      {
+        "q": {
+          "mr": "जानेवारी 2026 मधील 99 व्या अखिल भारतीय मराठी साहित्य संमेलनाचे अध्यक्ष कोण होते?",
+          "en": "Who presided over the 99th Akhil Bharatiya Marathi Sahitya Sammelan in January 2026?"
+        },
+        "opts": [
+          {
+            "mr": "रवींद्र शोभणे",
+            "en": "Ravindra Shobhane"
+          },
+          {
+            "mr": "तारा भवाळकर",
+            "en": "Tara Bhawalkar"
+          },
+          {
+            "mr": "विश्वास पाटील",
+            "en": "Vishwas Patil"
+          },
+          {
+            "mr": "भालचंद्र नेमाडे",
+            "en": "Bhalchandra Nemade"
+          }
+        ],
+        "ans": 2,
+        "exp": {
+          "mr": "विश्वास पाटील हे “पानिपत” या कादंबरीचे लेखक आहेत.",
+          "en": "Vishwas Patil is the author of the novel “Panipat”."
+        }
+      },
+      {
+        "q": {
+          "mr": "99 वे अखिल भारतीय मराठी साहित्य संमेलन कोठे झाले?",
+          "en": "Where was the 99th Akhil Bharatiya Marathi Sahitya Sammelan held?"
+        },
+        "opts": [
+          {
+            "mr": "नवी दिल्ली",
+            "en": "New Delhi"
+          },
+          {
+            "mr": "वर्धा",
+            "en": "Wardha"
+          },
+          {
+            "mr": "अमळनेर",
+            "en": "Amalner"
+          },
+          {
+            "mr": "सातारा",
+            "en": "Satara"
+          }
+        ],
+        "ans": 3,
+        "exp": {
+          "mr": "हे संमेलन 1 ते 4 जानेवारी 2026 दरम्यान झाले.",
+          "en": "It was held from 1 to 4 January 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "मार्च 2026 मध्ये महाराष्ट्राचे राज्यपाल म्हणून कोणाची नियुक्ती झाली?",
+          "en": "Who was appointed Governor of Maharashtra in March 2026?"
+        },
+        "opts": [
+          {
+            "mr": "जिष्णू देव वर्मा",
+            "en": "Jishnu Dev Varma"
+          },
+          {
+            "mr": "आचार्य देवव्रत",
+            "en": "Acharya Devvrat"
+          },
+          {
+            "mr": "रमेश बैस",
+            "en": "Ramesh Bais"
+          },
+          {
+            "mr": "सी. पी. राधाकृष्णन",
+            "en": "C. P. Radhakrishnan"
+          }
+        ],
+        "ans": 0,
+        "exp": {
+          "mr": "5 मार्च 2026 रोजी राष्ट्रपती भवनाने ही नियुक्ती जाहीर केली.",
+          "en": "Rashtrapati Bhavan announced the appointment on 5 March 2026."
+        }
+      },
+      {
+        "q": {
+          "mr": "महाराष्ट्राचा 2026-27 चा अर्थसंकल्प विधानसभेत कोणी मांडला?",
+          "en": "Who presented Maharashtra's Budget for 2026-27 in the Assembly?"
+        },
+        "opts": [
+          {
+            "mr": "चंद्रशेखर बावनकुळे",
+            "en": "Chandrashekhar Bawankule"
+          },
+          {
+            "mr": "देवेंद्र फडणवीस",
+            "en": "Devendra Fadnavis"
+          },
+          {
+            "mr": "एकनाथ शिंदे",
+            "en": "Eknath Shinde"
+          },
+          {
+            "mr": "सुनेत्रा पवार",
+            "en": "Sunetra Pawar"
+          }
+        ],
+        "ans": 1,
+        "exp": {
+          "mr": "मुख्यमंत्री फडणवीस यांनी 6 मार्च 2026 रोजी अर्थसंकल्प मांडला.",
+          "en": "Chief Minister Fadnavis presented it on 6 March 2026."
         }
       }
     ]
